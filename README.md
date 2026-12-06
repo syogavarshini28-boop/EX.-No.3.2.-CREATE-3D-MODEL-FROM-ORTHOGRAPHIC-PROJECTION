@@ -51,7 +51,7 @@ create a circle at the center of the plane of diameter of
 20mm.  
 13. After creating it, it is time to extrude the circle that also 
 wants to look like a hole.
-    <img width="331" height="104" alt="Screenshot 2026-11-17 023818" src="https://github.com/user-attachments/assets/2f755f1d-2a2a-4cce-a0fd-d085d43b4a76" />
+   <img width="331" height="104" alt="Screenshot 2026-11-17 023818" src="https://github.com/user-attachments/assets/9980b7ca-2132-4c87-a857-e270104b7d05" />
 14. After finishing the sketch, switch to the drawing mode 
 to plot the sketch in ISO standard.
     <img width="1053" height="712" alt="Screenshot 2026-11-17 015620" src="https://github.com/user-attachments/assets/683fe33f-91e5-44f0-b105-7f11015329c2" />
