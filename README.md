@@ -54,7 +54,6 @@ wants to look like a hole.
     <img width="331" height="104" alt="Screenshot 2026-11-17 023818" src="https://github.com/user-attachments/assets/33ab4ace-efe6-46d1-ad43-3e7398a98e35" />
 14. After finishing the sketch, switch to the drawing mode 
 to plot the sketch in ISO standard.
-    <img width="1053" height="712" alt="Screenshot 2026-11-17 015620" src="https://github.com/user-attachments/assets/683fe33f-91e5-44f0-b105-7f11015329c2" />
 15. Use project views in the drawing mode to get the front 
 view, right view and top view of the given sketch.  
 16. Use project views in the drawing mode to get the front 
