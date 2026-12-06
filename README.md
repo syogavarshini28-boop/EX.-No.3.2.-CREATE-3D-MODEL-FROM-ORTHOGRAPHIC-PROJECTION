@@ -54,10 +54,11 @@ wants to look like a hole.
     <img width="331" height="104" alt="Screenshot 2026-11-17 023818" src="https://github.com/user-attachments/assets/2f755f1d-2a2a-4cce-a0fd-d085d43b4a76" />
 14. After finishing the sketch, switch to the drawing mode 
 to plot the sketch in ISO standard.
+    <img width="1053" height="712" alt="Screenshot 2026-11-17 015620" src="https://github.com/user-attachments/assets/683fe33f-91e5-44f0-b105-7f11015329c2" />
     <img width="487" height="535" alt="Screenshot 2026-11-17 225939" src="https://github.com/user-attachments/assets/732c5d01-ba6c-41fe-84dc-2404e1a23668" />
-15. Use project views in the drawing mode to get the front 
+16. Use project views in the drawing mode to get the front 
 view, right view and top view of the given sketch.  
-16. Then we can plot the linear dimensions, diameter/
+17. Then we can plot the linear dimensions, diameter/
 radius dimensions of the given sketch using the projected 
 views.
     <img width="236" height="461" alt="Screenshot 2026-11-17 230311" src="https://github.com/user-attachments/assets/ff619ba9-2c82-4a61-8367-d0fd10137e02" />
@@ -67,7 +68,7 @@ views.
 
 ## OUTPUT:
 <img width="798" height="564" alt="Screenshot 2026-11-18 215529" src="https://github.com/user-attachments/assets/55808f74-94f4-4439-a4d7-da152386d541" />
-<img width="798" height="564" alt="Screenshot 2026-11-18 215529" src="https://github.com/user-attachments/assets/8097fef2-24a5-4c07-bf5a-8d48b8dc265d" />
+<img width="1053" height="712" alt="Screenshot 2026-11-17 015620" src="https://github.com/user-attachments/assets/5716f0f2-85a7-48ee-b209-d4050ecd85ac" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
