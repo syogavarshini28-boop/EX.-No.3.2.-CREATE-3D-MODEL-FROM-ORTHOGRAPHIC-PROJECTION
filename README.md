@@ -55,7 +55,8 @@ wants to look like a hole.
 14. After finishing the sketch, switch to the drawing mode 
 to plot the sketch in ISO standard.
     <img width="1053" height="712" alt="Screenshot 2026-11-17 015620" src="https://github.com/user-attachments/assets/683fe33f-91e5-44f0-b105-7f11015329c2" />
-    <img width="487" height="535" alt="Screenshot 2026-11-17 225939" src="https://github.com/user-attachments/assets/732c5d01-ba6c-41fe-84dc-2404e1a23668" />
+15. Use project views in the drawing mode to get the front 
+view, right view and top view of the given sketch.  
 16. Use project views in the drawing mode to get the front 
 view, right view and top view of the given sketch.  
 17. Then we can plot the linear dimensions, diameter/
